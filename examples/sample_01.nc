@@ -1,0 +1,4 @@
+INPUT A
+INPUT B
+SUM = A + B
+PRINT SUM
